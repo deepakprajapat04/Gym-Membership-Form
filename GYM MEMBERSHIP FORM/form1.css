@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+}
+
+body {
+    background-image: url(PAGE1.webp);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+header {
+    text-decoration: double;
+    font-size: x-large;
+}
+
+input{
+    background-color: rgb(248, 248, 239);
+    border: 4px inset grey;
+    padding: 5px;
+}
+
+input[type = submit]{
+    background-color: green;
+}
+
+input[type = reset]{
+    background-color: red;
+}
